@@ -141,7 +141,7 @@ end
 
 The comment is the design principle: **terms are decoded only after their signature is verified.** Once authentication precedes decoding, whether the decoder tolerates structs stops being a security boundary. The boundary moved from data format to authentication. Two guards came along: a size cap on unsigned keysets, and rejection of compressed ETF payloads (`<<131, 80, ...>>`). And `Ash.Expr.expr?/1` stayed as defence in depth rather than the primary control, because a check that does not look inside structs cannot be the thing that carries the weight.
 
-### 4.3 db_connection: delete the `apply`
+### 4.3 db_connection: deleting the apply clause
 
 The fix that breaks the chain's last link deleted one clause:
 
