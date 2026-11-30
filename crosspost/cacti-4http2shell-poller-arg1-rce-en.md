@@ -176,7 +176,7 @@ Within one session and a short window: a guest `auth_profile.php?tab=general` fe
 
 ## 5. Patch analysis
 
-### 5.1 The 1.2.31 maintenance patch (PR #9013, `8910e2a`)
+### 5.1 The 1.2.31 maintenance patch (PR #9013, commit 8910e2a)
 
 Seven files, +123/−13, in four movements.
 
@@ -190,7 +190,7 @@ The UI moves from GET to POST with CSRF: profile resets and logout-everywhere no
 
 Understand what this patch is: it blocks the write. The `LIMIT` concatenation in `graph_view.php` and `lib/auth.php` is untouched. The defence is that no bad value can be stored — reasonable, but a single layer. Add another write path, or find an exception in the validation helper, and the site reopens.
 
-### 5.2 The defense-in-depth patch (PR #9014, `49fd19b`)
+### 5.2 The defense-in-depth patch (PR #9014, commit 49fd19b)
 
 Eight files, +643/−89. This one is broader: a new `lib/user_setting_validation.php` (256 lines) holding per-setting validation, `csrf_require_post()`, guest mutations rejected across profile and realtime endpoints. In `graph_realtime.php` it enforces `is_graph_allowed()` before poller execution and cache reads, anchors the `graph_nolegend` regex, validates `sess_realtime_hash`, and clamps realtime intervals before they reach a shell.
 

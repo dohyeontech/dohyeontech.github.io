@@ -5,7 +5,7 @@
 <link>https://dohyeontech.github.io/</link>
 <description>제로데이·공급망 공격·AI 보안을 소스 레벨에서 분석하는 엔지니어링 저널.</description>
 <language>ko</language>
-<lastBuildDate>Mon, 30 Nov 2026 09:09:45 +0900</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 09:14:06 +0900</lastBuildDate>
 <atom:link href="https://dohyeontech.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>[취약점 분석] 4번의 HTTP 요청이 셸이 됐다 — Cacti 4HTTP2SHELL</title><link>https://dohyeontech.github.io/posts/cacti-4http2shell-poller-arg1-rce/</link><guid isPermaLink="true">https://dohyeontech.github.io/posts/cacti-4http2shell-poller-arg1-rce/</guid><pubDate>Mon, 30 Nov 2026 09:45:00 +0900</pubDate><category>취약점 분석</category><description>11월 26일 공개된 Cacti 제로데이 체인(4HTTP2SHELL)은 게스트 세션에서 시작해 프로필 설정에 SQL을 심고, 그 값이 그래프 미리보기의 LIMIT 절에 붙으면서 폴러 명령을 바꾼다. 네 번째 요청에서 popen이 그 명령을 실행한다. 패치는 11월 28일 머지됐지만 1.2.32는 아직 나오지 않았고, CVE도 KEV 등재도 없다. 서로 다른 두 연구자가 같은 결함에 닿은 과정과, 그 결함이 왜 세 번 연속 같은 파일에서 나왔는지를 소스 레벨에서 뜯어본다.</description></item>
 <item><title>[침해 분석] 13자리 등기번호가 신분증이 됐다 — 인터넷우체국 배달장소 변경서비스 유출</title><link>https://dohyeontech.github.io/posts/koreapost-tracking-number-enumeration/</link><guid isPermaLink="true">https://dohyeontech.github.io/posts/koreapost-tracking-number-enumeration/</guid><pubDate>Sun, 29 Nov 2026 09:40:00 +0900</pubDate><category>개인정보 침해</category><description>우정사업본부가 11월 28일 인터넷우체국 개인정보 유출을 확인했다. 해커는 로그인 없이 13자리 등기번호를 대입해 배달장소 변경서비스에서 수취인의 성명·주소·전화번호를 조회했고, 11월 17일부터 24일까지 8일간 벌어진 일이다. 하루치 분석만 11만3,855명이다. 무엇이 확인됐고 무엇이 아직 아닌지, 그리고 등기번호를 '조회 권한'으로 쓴 설계가 왜 무너졌는지를 뜯어본다.</description></item>
