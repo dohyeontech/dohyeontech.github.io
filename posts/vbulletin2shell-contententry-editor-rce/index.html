@@ -79,11 +79,16 @@
 <p>NVD가 이 CVE를 직접 분석하지 않고 <code>Deferred</code>로 두었다는 점은 실무에서 의미가 있다. 취약점 관리 도구가 NVD 상태를 근거로 우선순위를 정한다면, 이 항목은 "분석 대기"로 남아 있을 수 있다. 반대로 VulnCheck는 자사 KEV에 넣었고, CISA 조정관 명의의 SSVC 평가는 악용 단계를 <code>poc</code>로, 자동화 가능을 <code>yes</code>로 적었다. 요청 하나짜리 익스플로잇이 공개돼 있다는 사실이 그대로 점수에 반영된 셈이다.</p>
 <h2>1. 요청 하나가 지나가는 네 개의 문</h2>
 <p>공격면은 관리자 페이지도, 로그인 폼도 아니다. 게스트가 템플릿을 렌더링하는 정상 기능이다. 연구자가 정리한 호출 사슬은 이렇다.</p>
-<div class="codeblock"><pre><code class="language-text">#1  POST /ajax/render/contententry_editor        세션 없는 게스트
-#2  bbcode::parseWysiwyg()                       conversation[rawtext] + conversation[attachments]
-#3  unserialize($settings)                       includes/vb5/template/bbcode.php — 클래스 제한 없음
-#4  FileCookieJar::__destruct() → PumpStream::__toString() → HandlerStack::resolve()
-#5  shell_exec("id")                             웹 서버 사용자 권한</code></pre><button class="copy" type="button" aria-label="코드 복사">COPY</button></div>
+<div class="codeblock"><pre><code class="language-text">#1  POST /ajax/render/contententry_editor
+    세션 없는 게스트, POST 필드 = 템플릿 변수
+#2  bbcode::parseWysiwyg()
+    [ATTACH=CONFIG]n1[/ATTACH] → 1번 첨부 설정 조회
+#3  unserialize($settings)
+    includes/vb5/template/bbcode.php, 클래스 제한 없음
+#4  FileCookieJar::__destruct()
+    → PumpStream::__toString()
+    → HandlerStack::resolve()
+#5  shell_exec("id")  — 웹 서버 사용자 권한</code></pre><button class="copy" type="button" aria-label="코드 복사">COPY</button></div>
 <p>1번 문이 열려 있는 이유는 기능 설계 그 자체다. <code>contententry_editor</code>는 글쓰기 화면의 에디터를 서버에서 렌더링해 주는 엔드포인트이고, 게스트도 이 화면을 받을 수 있다. POST 필드는 템플릿 변수로 그대로 들어간다. 문제는 그다음, 2번 문이다. 템플릿이 <code>conversation[rawtext]</code>와 <code>conversation[attachments]</code>를 BBCode 파서에 넘기고, <code>[ATTACH=CONFIG]n1[/ATTACH]</code>라는 태그를 만나면 파서가 1번 첨부의 설정을 읽는다.</p>
 <p>3번 문에서 그 설정이 <code>unserialize()</code>로 들어간다. 위치는 <code>includes/vb5/template/bbcode.php</code>, 클래스 제한은 없다. PHP의 <code>unserialize()</code>는 기본값이 "모든 클래스 허용"이므로, 직렬화 문자열 안에 적힌 클래스 이름이 오토로드 경로에 있으면 그 클래스의 객체가 그대로 만들어진다. 사용자가 보낸 문자열로 객체를 만드는 순간, 그 객체의 소멸자·매직 메서드가 공격자의 코드가 된다. 이것이 CWE-502의 전형이다.</p>
 <p>요청 원문은 이렇게 생겼다. 마지막 <code>settings</code> 필드가 페이로드다.</p>

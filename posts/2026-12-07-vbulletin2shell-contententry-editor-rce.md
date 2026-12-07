@@ -35,11 +35,16 @@ NVD가 이 CVE를 직접 분석하지 않고 `Deferred`로 두었다는 점은 �
 공격면은 관리자 페이지도, 로그인 폼도 아니다. 게스트가 템플릿을 렌더링하는 정상 기능이다. 연구자가 정리한 호출 사슬은 이렇다.
 
 ```text
-#1  POST /ajax/render/contententry_editor        세션 없는 게스트
-#2  bbcode::parseWysiwyg()                       conversation[rawtext] + conversation[attachments]
-#3  unserialize($settings)                       includes/vb5/template/bbcode.php — 클래스 제한 없음
-#4  FileCookieJar::__destruct() → PumpStream::__toString() → HandlerStack::resolve()
-#5  shell_exec("id")                             웹 서버 사용자 권한
+#1  POST /ajax/render/contententry_editor
+    세션 없는 게스트, POST 필드 = 템플릿 변수
+#2  bbcode::parseWysiwyg()
+    [ATTACH=CONFIG]n1[/ATTACH] → 1번 첨부 설정 조회
+#3  unserialize($settings)
+    includes/vb5/template/bbcode.php, 클래스 제한 없음
+#4  FileCookieJar::__destruct()
+    → PumpStream::__toString()
+    → HandlerStack::resolve()
+#5  shell_exec("id")  — 웹 서버 사용자 권한
 ```
 
 1번 문이 열려 있는 이유는 기능 설계 그 자체다. `contententry_editor`는 글쓰기 화면의 에디터를 서버에서 렌더링해 주는 엔드포인트이고, 게스트도 이 화면을 받을 수 있다. POST 필드는 템플릿 변수로 그대로 들어간다. 문제는 그다음, 2번 문이다. 템플릿이 `conversation[rawtext]`와 `conversation[attachments]`를 BBCode 파서에 넘기고, `[ATTACH=CONFIG]n1[/ATTACH]`라는 태그를 만나면 파서가 1번 첨부의 설정을 읽는다.
