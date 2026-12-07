@@ -3,7 +3,7 @@ title: "[취약점 분석] 게스트의 POST 한 번 — vBulletin2Shell, unseri
 seo_title: "vBulletin2Shell — 게스트 POST 한 번으로 끝나는 RCE"
 slug: vbulletin2shell-contententry-editor-rce
 date: "2026-12-07"
-time: "09:40"
+time: "09:12"
 category: "취약점 분석"
 tags: ["vBulletin", "CVE-2026-137330", "CVE-2026-137328", "CWE-502", "PHP 객체 주입", "Guzzle", "역직렬화", "웹 포럼"]
 thumbnail: /assets/images/thumb_vbulletin2shell.png
