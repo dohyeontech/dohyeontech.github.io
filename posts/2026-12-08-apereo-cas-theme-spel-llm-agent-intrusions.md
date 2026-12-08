@@ -62,12 +62,12 @@ return getDefaultThemeName();
 기본 테마 이름만 아니면 통과다. 그 이름이 이 배포판에 실제로 존재하는 템플릿 묶음인지, `../../`로 경로를 벗어나는 문자열인지는 확인하지 않는다. 이 값이 다음으로 들어가는 곳이 뷰 계층이다. `ThemeBasedViewResolver.resolveViewName()`이 요청마다 테마 이름을 뽑아 `ThemeViewResolver`를 만들고(팩토리 `create()`는 7.3.8.3 기준 `ThemeViewResolver.java:95-101`), 그 리졸버가 뷰를 로드할 때 테마 이름을 템플릿 이름 앞에 붙인다.
 
 ```java
-// ThemeViewResolver.configureTemplateThemeDefaultLocation() — 7.3.8.3 :105-115
+// ThemeViewResolver.configureTemplateThemeDefaultLocation() — 7.3.8.3
 val baseTemplateName = thymeleafView.getTemplateName();
-val templateName = theme + '/' + baseTemplateName;                 // 테마 이름이 템플릿 이름에 섞인다
+val templateName = theme + '/' + baseTemplateName;   // 테마 이름이 템플릿 이름에
 val path = thymeleafProperties.getPrefix().concat(templateName)...
 if (location.exists(applicationContext)) {
-    thymeleafView.setTemplateName(templateName);                   // 존재하면 뷰의 템플릿 이름 교체
+    thymeleafView.setTemplateName(templateName);      // 존재하면 템플릿 교체
 }
 ```
 
@@ -109,22 +109,23 @@ curl -s 'https://cas.example.edu/cas/login' -H 'theme: <template expression>'
 
 Apereo의 9월 8일 공지는 패치로 7.3.8.3을 지목하고 세부는 유예 기간 뒤로 미뤘다. 실제 코드에서 이 취약점 계열을 닫는 변경은 9월 9일 커밋 `cf20a111d3`("memoize themes and protect theme caching feeds in unbounded caches")에 들어 있다. 커밋이 바꾼 것은 세 군데다.
 
-| 파일 | 변경 | 의미 |
+| 파일 | 바뀐 것 | 효과 |
 | :--- | :--- | :--- |
-| ChainingThemeResolver.java | `isThemeDefined()` 추가, 사슬 통과 조건에 정의 검사 삽입 | 이름이 실제 테마 정의와 맞지 않으면 다음 리졸버로 넘김 |
-| HttpUtils.java | 요청 헤더 키·값의 `SpringExpressionLanguageValueResolver` 해석 제거 | 아웃바운드 REST 호출 헤더에서 SpEL 평가 경로 제거 |
-| RegisteredServiceThemeResolver.java | 요청 속성에 해석 결과를 저장 | 요청당 1회 해석, 템플릿 조회마다 반복하지 않음 |
+| ChainingThemeResolver | `isThemeDefined()` 추가 | 정의 없는 이름은 다음 리졸버로 넘김 |
+| HttpUtils | 헤더 키·값의 SpEL 해석 제거 | 아웃바운드 REST 호출의 평가 경로 삭제 |
+| RegisteredServiceThemeResolver | 요청 속성에 결과 저장 | 요청당 1회만 해석 |
 
 핵심은 `isThemeDefined()`다. 테마 이름을 받으면 `[테마이름].properties` 파일이 설정된 템플릿 프리픽스 루트에 있는지, 없으면 클래스패스 루트에 있는지 확인하고, 둘 다 아니면 그 이름을 버린다. 성공한 이름만 캐시한다. 코드에 붙은 주석은 "성공한 조회만 기록하므로 배포판이 실제로 배포하는 테마 수로 상한이 생긴다"고 적는다. 공격자가 임의 문자열을 계속 넣어도 캐시가 무한히 자라지 않게 한 같은 커밋의 다른 정리와 맞물린다.
 
 같은 커밋이 함께 넣은 테스트가 이 수정이 무엇을 막으려 했는지 그대로 보여준다.
 
 ```text
-verifyDefinedThemeFromRequestHeader            → theme: custom-theme            → custom-theme
-verifyUndefinedThemeFromRequestHeaderIsIgnored → theme: <random UUID>           → cas-theme-default
-verifyTraversingThemeFromRequestHeaderIsIgnored→ theme: ../../../../etc/cas/config → cas-theme-default
-verifyUndefinedThemeFromRequestHeaderYieldsToRegisteredService                 → 서비스 테마 사용
-verifyUndefinedThemeFromRestEndpointIsIgnored  → REST 엔드포인트가 존재하지 않는 이름 반환 → 기본 테마
+# 입력한 theme 헤더 → 해석된 테마 (ChainingThemeResolverTests)
+custom-theme               → custom-theme        정의된 테마
+<random UUID>              → cas-theme-default   정의 없음: 무시
+../../../../etc/cas/config → cas-theme-default   경로 탈출: 무시
+bogus + 서비스 테마 지정    → 서비스 테마        다음 리졸버로 양보
+REST가 없는 이름을 반환    → cas-theme-default   존재하지 않는 이름
 ```
 
 세 번째 줄이 눈에 걸린다. 정의되지 않은 임의 문자열뿐 아니라 `../../../../etc/cas/config` 같은 경로 탈출까지 테스트로 고정했다는 것은, 테마 이름이 템플릿·리소스 경로를 만드는 자리에 그대로 쓰인다는 것을 프로젝트도 인정한 셈이다. 다섯 번째 줄은 Groovy 스크립트나 REST 엔드포인트가 테마 이름을 돌려주는 구성까지 같은 계약 아래로 끌어온다. 이 수정과 함께 8.1.0-RC2 릴리스 노트에는 "요청 헤더·쿠키·세션 값에서 온 이름이 아무 검사 없이 사용되던 틈을 닫는다"는 문장이 들어갔다.
