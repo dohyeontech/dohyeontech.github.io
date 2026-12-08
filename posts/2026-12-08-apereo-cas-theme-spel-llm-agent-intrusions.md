@@ -111,9 +111,9 @@ Apereo의 9월 8일 공지는 패치로 7.3.8.3을 지목하고 세부는 유예
 
 | 파일 | 변경 | 의미 |
 | :--- | :--- | :--- |
-| `ChainingThemeResolver.java` | `isThemeDefined()` 추가, 사슬 통과 조건에 정의 검사 삽입 | 이름이 실제 테마 정의와 맞지 않으면 다음 리졸버로 넘김 |
-| `HttpUtils.java` | 요청 헤더 키·값의 `SpringExpressionLanguageValueResolver` 해석 제거 | 아웃바운드 REST 호출 헤더에서 SpEL 평가 경로 제거 |
-| `RegisteredServiceThemeResolver.java` | 요청 속성에 해석 결과를 저장 | 요청당 1회 해석, 템플릿 조회마다 반복하지 않음 |
+| ChainingThemeResolver.java | `isThemeDefined()` 추가, 사슬 통과 조건에 정의 검사 삽입 | 이름이 실제 테마 정의와 맞지 않으면 다음 리졸버로 넘김 |
+| HttpUtils.java | 요청 헤더 키·값의 `SpringExpressionLanguageValueResolver` 해석 제거 | 아웃바운드 REST 호출 헤더에서 SpEL 평가 경로 제거 |
+| RegisteredServiceThemeResolver.java | 요청 속성에 해석 결과를 저장 | 요청당 1회 해석, 템플릿 조회마다 반복하지 않음 |
 
 핵심은 `isThemeDefined()`다. 테마 이름을 받으면 `[테마이름].properties` 파일이 설정된 템플릿 프리픽스 루트에 있는지, 없으면 클래스패스 루트에 있는지 확인하고, 둘 다 아니면 그 이름을 버린다. 성공한 이름만 캐시한다. 코드에 붙은 주석은 "성공한 조회만 기록하므로 배포판이 실제로 배포하는 테마 수로 상한이 생긴다"고 적는다. 공격자가 임의 문자열을 계속 넣어도 캐시가 무한히 자라지 않게 한 같은 커밋의 다른 정리와 맞물린다.
 
