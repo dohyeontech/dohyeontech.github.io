@@ -5,7 +5,7 @@
 <link>https://dohyeontech.github.io/</link>
 <description>제로데이·공급망 공격·AI 보안을 소스 레벨에서 분석하는 엔지니어링 저널.</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 02:42:18 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 02:44:37 +0900</lastBuildDate>
 <atom:link href="https://dohyeontech.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>[긴급 속보] Cisco 메일 게이트웨이, 메일 한 통에 root가 뚫린다 (CVE-2026-131530)</title><link>https://dohyeontech.github.io/posts/cisco-esa-antispam-root-rce-cve-2026-131530/</link><guid isPermaLink="true">https://dohyeontech.github.io/posts/cisco-esa-antispam-root-rce-cve-2026-131530/</guid><pubDate>Thu, 10 Dec 2026 02:58:00 +0900</pubDate><category>보안</category><description>12월 9일 Cisco Secure Email Gateway의 Anti-Spam 엔진에서 인증 없이 root 명령 실행에 이르는 CVE-2026-131530이 공개됐고, 같은 날 CISA KEV에 올라 기한이 12월 12일로 잡혔다. CVSS는 6.5인데 벤더 등급이 Critical인 이유, 헤더 파싱과 동적 평가 사이에서 끊어진 경계, 재시작 없이 끝나는 엔진 업데이트, 그리고 침해가 의심될 때 로그를 지우기 전에 해야 할 순서를 1차 자료로 정리한다.</description></item>
 <item><title>[분석] NemesIIS — 기본 설정 IIS에서 인증 없이 코드가 컴파일된다</title><link>https://dohyeontech.github.io/posts/nemesiis-iis-aspnet-compilation-rce/</link><guid isPermaLink="true">https://dohyeontech.github.io/posts/nemesiis-iis-aspnet-compilation-rce/</guid><pubDate>Wed, 09 Dec 2026 09:22:00 +0900</pubDate><category>보안</category><description>2026년 12월 8일 마이크로소프트의 마지막 정기 업데이트에 섞여 나온 CVE-2026-142748은 조건이 놀랄 만큼 없다. 기본 설정의 IIS에 ASP.NET이 켜져 있으면, 인증도 사용자 조작도 사용자 정의 애플리케이션도 없이 HTTP 요청 한 번으로 서버에서 코드가 돈다. 결함은 ASP.NET이 요청을 받아 소스를 생성하고 컴파일하는 파이프라인, 그중 URL 경로가 생성 소스의 컴파일러 지시문 안으로 들어가는 지점에 있다. 연구진이 공개를 미룬 가운데 마이크로소프트가 공개한 WAF 정규식이 공격 형태를 그대로 드러내고 있어, 그 규칙에서 역산한 트리거 구조와 패치 전에 지금 할 수 있는 일을 1차 자료로 정리한다.</description></item>
