@@ -47,10 +47,10 @@ HCP Terraform 쪽 위험은 성격이 다르다. 이 서비스는 원격 state�
 
 StepSecurity가 공개 이벤트 피드로 두 계정의 평소 이력을 복원했다. 둘 다 오래된 장기 계정이고, GitHub App이 아니다. 앱이 아니라 사용자 계정이라는 점이 중요하다. 토큰이 만료되지 않고, 권한이 저장소 단위로 고정되며, 누가 그 토큰을 들고 있는지가 "어떤 앱이 설치됐는가"만큼 명확하지 않다.
 
-| 계정 | 생성 | 평소 하던 일 |
-| :--- | :--- | :--- |
-| `hc-github-team-secure-vault-core` | 2021-04-22 | `vault` `main`에 동기화 커밋 직접 push(관측 창에서 12회 이상), `release/2.2.x`에도 4회 이상, `vault-plugin-auth-jwt` v0.27.3·`vault-plugin-auth-kubernetes` v0.25.2 릴리스 게시 |
-| `hashibot-web` | 2020-03-24 | `web-unified-docs` 문서 동기화, `main` 병합 포함 |
+| 계정 | 평소 하던 일 |
+| :--- | :--- |
+| `hc-github-team-secure-vault-core` (2021-04-22 생성) | `vault` `main`에 동기화 커밋 직접 push(관측 창에서 12회 이상), `release/2.2.x`에도 4회 이상, `vault-plugin-auth-jwt` v0.27.3·`vault-plugin-auth-kubernetes` v0.25.2 릴리스 게시 |
+| `hashibot-web` (2020-03-24 생성) | `web-unified-docs` 문서 동기화, `main` 병합 포함 |
 
 다시 말해 이 두 계정은 이미 Vault의 기본 브랜치와 릴리스 브랜치에 쓸 수 있었고, 플러그인 생태계에서 릴리스를 게시할 수 있었다. 탈취된 토큰이 그 권한 전부를 갖고 있었는지는 알 수 없지만, 갖고 있었다면 악성 코드를 심는 일은 브랜치 하나 만들 필요도 없었다. 공격자는 그 길을 택하지 않았다. 흔적을 남기지 않으면서 자격증명만 쓸어 담는 쪽이 목적에 맞았기 때문이다.
 
