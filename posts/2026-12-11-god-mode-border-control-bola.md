@@ -1,6 +1,6 @@
 ---
 title: "[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA"
-seo_title: "국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA"
+seo_title: "국경의 갓 모드 — 6개국 여권·비자 백오피스에서 무너진 서버측 인가 판정"
 slug: god-mode-border-control-bola
 date: "2026-12-11"
 time: "09:00"

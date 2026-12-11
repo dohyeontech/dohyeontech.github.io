@@ -5,7 +5,7 @@
 <link>https://dohyeontech.github.io/</link>
 <description>제로데이·공급망 공격·AI 보안을 소스 레벨에서 분석하는 엔지니어링 저널.</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 09:06:04 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:07:17 +0900</lastBuildDate>
 <atom:link href="https://dohyeontech.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA</title><link>https://dohyeontech.github.io/posts/god-mode-border-control-bola/</link><guid isPermaLink="true">https://dohyeontech.github.io/posts/god-mode-border-control-bola/</guid><pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate><category>침해 분석</category><description>12월 10일 런던 Black Hat Europe에서 공개된 이튼 즈비어의 연구는 나이지리아·에티오피아·피지·스리랑카·잠비아·가나 6개국의 국경·이민 시스템을 무력화했다. 제로데이는 하나도 없었다. 브라우저가 보낸 역할과 객체 ID를 서버가 검증하지 않은, 교과서적인 BOLA·BFLA였다. 830k 국제여권 신청, 247만 국내여권, 150만 가나 비자, 130만 에티오피아 e-비자, 승객정보 500만 건이 문 앞에 놓여 있었고, 그중 두 시스템에는 이미 다른 침입자의 흔적이 남아 있었다. 11일 새벽 영국 총리실이 '긴급 조사'에 들어갔다.</description></item>
 <item><title>[긴급 속보] IIS 경로 동등성 오류로 보호된 관리자 페이지가 열린다 — CVE-2026-105519</title><link>https://dohyeontech.github.io/posts/iis-oob-path-equivalence-cve-2026-105519/</link><guid isPermaLink="true">https://dohyeontech.github.io/posts/iis-oob-path-equivalence-cve-2026-105519/</guid><pubDate>Fri, 11 Dec 2026 05:55:00 +0900</pubDate><category>긴급 속보</category><description>12월 10일 마이크로소프트가 정기 일정 밖에서 IIS 업데이트를 냈다. CVE-2026-105519는 ASP.NET Forms 인증과 설정 기반 접근 제한이 걸린 엔드포인트에서, 같은 경로를 서로 다르게 해석하는 틈으로 인가를 통과시키는 결함이다. 마이크로소프트는 악용을 확인했다고 밝혔고 CISA는 같은 날 KEV에 올려 12월 13일을 기한으로 잡았다. 정확한 트리거는 아직 공개되지 않았다. 확인된 사실과, 공개된 인접 사례로 좁힐 수 있는 공격면, 지금 서버에서 할 수 있는 일을 정리한다.</description></item>
