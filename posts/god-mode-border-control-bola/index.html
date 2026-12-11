@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA</title>
+<meta name="description" content="12월 10일 런던 Black Hat Europe에서 공개된 이튼 즈비어의 연구는 나이지리아·에티오피아·피지·스리랑카·잠비아·가나 6개국의 국경·이민 시스템을 무력화했다. 제로데이는 하나도 없었다. 브라우저가 보낸 역할과 객체 ID를 서버가 검증하지 않은, 교과서적인 BOLA·BFLA였다. 830k 국제여권 신청, 247만 국내여권, 150만 가나 비자, 130만 에티오피아 e-비자, 승객정보 500만 건이 문 앞에 놓여 있었고, 그중 두 시스템에는 이미 다른 침입자의 흔적이 남아 있었다. 11일 새벽 영국 총리실이 '긴급 조사'에 들어갔다.">
+<link rel="canonical" href="https://dohyeontech.github.io/posts/god-mode-border-control-bola/">
+<meta name="author" content="김도현">
+<meta name="msvalidate.01" content="7F649621B27074264CFFB0DCE372E1A9">
+<meta name="follow.it-verification-code" content="HkWaSeha15KxTX63qKkR">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="도현의 테크브리프">
+<meta property="og:title" content="[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA">
+<meta property="og:description" content="12월 10일 런던 Black Hat Europe에서 공개된 이튼 즈비어의 연구는 나이지리아·에티오피아·피지·스리랑카·잠비아·가나 6개국의 국경·이민 시스템을 무력화했다. 제로데이는 하나도 없었다. 브라우저가 보낸 역할과 객체 ID를 서버가 검증하지 않은, 교과서적인 BOLA·BFLA였다. 830k 국제여권 신청, 247만 국내여권, 150만 가나 비자, 130만 에티오피아 e-비자, 승객정보 500만 건이 문 앞에 놓여 있었고, 그중 두 시스템에는 이미 다른 침입자의 흔적이 남아 있었다. 11일 새벽 영국 총리실이 '긴급 조사'에 들어갔다.">
+<meta property="og:url" content="https://dohyeontech.github.io/posts/god-mode-border-control-bola/">
+<meta property="og:image" content="https://dohyeontech.github.io/assets/images/thumb_border_god_mode.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA">
+<meta name="twitter:description" content="12월 10일 런던 Black Hat Europe에서 공개된 이튼 즈비어의 연구는 나이지리아·에티오피아·피지·스리랑카·잠비아·가나 6개국의 국경·이민 시스템을 무력화했다. 제로데이는 하나도 없었다. 브라우저가 보낸 역할과 객체 ID를 서버가 검증하지 않은, 교과서적인 BOLA·BFLA였다. 830k 국제여권 신청, 247만 국내여권, 150만 가나 비자, 130만 에티오피아 e-비자, 승객정보 500만 건이 문 앞에 놓여 있었고, 그중 두 시스템에는 이미 다른 침입자의 흔적이 남아 있었다. 11일 새벽 영국 총리실이 '긴급 조사'에 들어갔다.">
+<meta name="twitter:image" content="https://dohyeontech.github.io/assets/images/thumb_border_god_mode.png">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="도현의 테크브리프 RSS" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="도현의 테크브리프 JSON Feed" href="/feed.json">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css?v=c3f780e1">
+
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap header__inner">
+    <a class="brand" href="/">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__text">DOHYEON TECH BRIEF<span class="brand__suffix"> // CYBERSECURITY &amp; AI JOURNAL</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="" href="/">홈</a>
+      <a class="" href="/archive/">아카이브</a>
+      <a class="" href="/tools/">도구</a>
+      <a class="" href="/radar/">레이더</a>
+      <a href="https://dohyeon-sniper-bot.onrender.com/dashboard" target="_blank" rel="noopener">대시보드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post wrap">
+  <nav class="crumbs" aria-label="위치"><a href="/">홈</a><span>/</span><a href="/archive/">아카이브</a><span>/</span><span class="crumbs__here">침해 분석</span></nav>
+
+  <header class="post__head">
+    <div class="post__meta">
+      <span class="badge">침해 분석</span>
+      <time datetime="2026-12-11">2026년 12월 11일</time>
+      <span class="post__reading">26분 읽기</span>
+    </div>
+    <h1 class="post__title">[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA</h1>
+    <p class="post__summary">12월 10일 런던 Black Hat Europe에서 공개된 이튼 즈비어의 연구는 나이지리아·에티오피아·피지·스리랑카·잠비아·가나 6개국의 국경·이민 시스템을 무력화했다. 제로데이는 하나도 없었다. 브라우저가 보낸 역할과 객체 ID를 서버가 검증하지 않은, 교과서적인 BOLA·BFLA였다. 830k 국제여권 신청, 247만 국내여권, 150만 가나 비자, 130만 에티오피아 e-비자, 승객정보 500만 건이 문 앞에 놓여 있었고, 그중 두 시스템에는 이미 다른 침입자의 흔적이 남아 있었다. 11일 새벽 영국 총리실이 '긴급 조사'에 들어갔다.</p>
+    <div class="post__byline">
+      <span class="post__author">김도현</span>
+      <span class="post__tags"><span class="tag">#BOLA</span><span class="tag">#인가 우회</span><span class="tag">#여권</span><span class="tag">#비자</span><span class="tag">#Keycloak</span><span class="tag">#JWT</span><span class="tag">#API 보안</span><span class="tag">#Black Hat</span><span class="tag">#나이지리아</span><span class="tag">#국경 보안</span></span>
+    </div>
+  </header>
+
+  <figure class="post__hero">
+    <img src="/assets/images/thumb_border_god_mode.png?v=c0a4884d" alt="[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA" width="1200" height="675">
+  </figure>
+
+  <div class="post__body">
+<p>12월 10일 런던에서 열린 Black Hat Europe 2026 브리핑 제목은 「God Mode at the Border」였다. 발표자는 이튼 즈비어. 1년 넘게 여섯 나라의 여권·비자·출입국 시스템을 조사한 결과를 한자리에 풀어놓았다.</p>
+<p>다음 날, 한국시간 12월 11일 새벽에 영국 쪽 보도가 나왔다. 다우닝가가 "여권 데이터베이스 침해 가능성"에 대해 긴급 조사에 착수했다는 내용이다. 해리 왕자 부부, 에드워드 왕자, 보리스 존슨·토니 블레어 전 총리, 영국 국가안보보좌관 조너선 파월, 프랑스의 에마뉘엘 마크롱 대통령, 독일의 프랑크발터 슈타인마이어 대통령, 인도의 나렌드라 모디 총리, 덴마크 여왕 메리, 스웨덴 왕세녀 빅토리아, 샘 올트먼, 빌 게이츠의 여권과 여행 기록이 걸려 있었다.</p>
+<p>이 글에서 다루려는 것은 "누가 유명인의 여권을 봤나"가 아니다. 이 사건이 기술적으로 흥미로운 이유는 정반대다. 여섯 나라, 서로 다른 계약사, 서로 다른 스택에서 <strong>같은 한 줄의 원칙이 빠져 있었다.</strong> 인가 결정을 서버가 하지 않고 브라우저가 했다. 즈비어의 표현을 빌리면 "비밀 제로데이는 하나도 쓰이지 않았다. 고전적이고 잘 알려진 웹·API 버그"다.</p>
+<h2>숫자로 본 노출면</h2>
+<p>먼저 규모를 정리한다. 아래는 즈비어가 공개한 시스템별 접근 범위와 레코드 수다. 그가 1차 자료로 공개한 국가별 통계 파일과 WIRED·TechCrunch 교차 보도로 확인한 값이며, 표에 적은 숫자는 그가 실제로 조회한 시점의 것이다.</p>
+<div class="table-wrap"><table><thead><tr><th>국가</th><th>시스템 (개발사)</th><th>무엇이 열렸나</th><th>레코드</th></tr></thead><tbody><tr><td>나이지리아</td><td>국제여권 백오피스 (NIS)</td><td>54개 대사관 신청 조회·승인·거절</td><td>830k (합계)</td></tr><tr><td>나이지리아</td><td>국내여권 백오피스</td><td>신청 조회, 수수료·환불 조작</td><td>2.47M</td></tr><tr><td>나이지리아</td><td>Newworks 백오피스·Config</td><td>비자, e-비자, 도착비자, 대사관 운영</td><td>970k+</td></tr><tr><td>나이지리아</td><td>BMIS (국경관리정보시스템)</td><td>출입국 실시간 조회, 워치리스트, e게이트</td><td>승객 5M</td></tr><tr><td>에티오피아</td><td>E-Visa Admin (에티오피아항공)</td><td>신청 1.3M 조회·승인·거절·기간 변경</td><td>1.3M</td></tr><tr><td>가나</td><td>eCIMS (Eagle London)</td><td>비자 조회·상태 변경, 슈퍼관리자</td><td>1.51M</td></tr><tr><td>스리랑카</td><td>RCMS (IOM 개발)</td><td>EU발 송환·재입국 신청 관리</td><td>40k</td></tr><tr><td>잠비아</td><td>ZIMS (dotGov Solutions)</td><td>이름으로 전 국민 출입국 이력 검색</td><td>1M+ 추정</td></tr><tr><td>피지</td><td>ImmiHub (ITGalax)</td><td>비자·퍼밋 26k 조회, 이메일 로그</td><td>26k</td></tr></tbody></table></div>
+<p>나이지리아만 따로 떼어 보면 이렇다. 국제여권 백오피스는 54개 대사관 신청을 한 화면에서 다뤘다. 2026년 1월 30일 기준 런던 대사관에 121k, 54개 대사관 합계 370k였다. 즈비어가 공개한 최종 집계는 830k다. 국내여권 백오피스는 2023년 11월 13일 이후 2.47M 건을 담고 있었다. Newworks 계열은 국제여권 830k, 비자 404k, e-비자 304k, 도착비자 262k를 같은 API로 내줬다.</p>
+<p>가장 무거운 것은 BMIS다. 나이지리아 국경의 관제센터로, 여권 심사, 워치리스트, e-비자, e게이트, 수사, 용의자 색인, 송환·추방, 이민자 구금시설이 한 화면에 들어 있다. 그 안에는 실시간 출입국자 목록, 1,278명짜리 워치리스트, 항공사가 제출한 승객정보 500만 건, e게이트 이용자 189k, 임시취업허가 13k, eCERPAC 50k, ECOWAS 생체신분카드 신청 1.4k가 있었다.</p>
+<p>이 정도면 "웹사이트 하나가 뚫렸다"가 아니라 "한 나라의 국경 통제가 통째로 복제 가능한 상태였다"고 말하는 편이 정확하다.</p>
+<h2>여섯 개의 문, 같은 열쇠</h2>
+<p>각국의 결함을 나란히 놓고 보면 패턴이 하나로 수렴한다. 판정 로직이 클라이언트에 있고, 서버는 그 판정을 그대로 믿었다.</p>
+<h3>나이지리아 — Keycloak의 실패 경로를 성공 경로로</h3>
+<p>첫 표적은 검색으로 찾았다. 즈비어는 구글 대신 빙에서 "backoffice admin login"을 검색했고, 거기서 나이지리아 여권 백오피스가 걸렸다. 그는 빙이 비공개 사이트를 더 많이 노출한다고 적었다. 이 대목은 방어자에게 그대로 경고다. 검색엔진 색인 차단은 노출을 줄이는 조치일 뿐, 접근 통제가 아니다.</p>
+<p>국제여권 백오피스는 Angular SPA였고, 접속하면 곧바로 Keycloak 로그인으로 리다이렉트됐다. 계정을 만들 수 없는 사이트다. 반면 일반인이 여권을 신청하는 소비자 사이트는 회원가입이 됐다. 여기서 질문이 하나 나온다. 소비자 사이트에서 발급받은 Keycloak 토큰을 백오피스에 그대로 넣으면 어떻게 될까.</p>
+<p>처음에는 실패했다. 토큰 오류가 나고 로그인으로 되돌아갔다. 즈비어는 여기서 멈추지 않고 <strong>Keycloak 클라이언트 코드를 수정했다.</strong> 토큰 갱신이 실패하면 타는 실패 경로를 성공 경로 코드로 바꿔치기했다. 그러면 리프레시가 실패해도 클라이언트는 성공했다고 믿는다.</p>
+<div class="codeblock"><pre><code class="language-javascript">// 개념도: 리프레시 실패 시 예외를 던지던 분기를 성공 객체 반환으로 교체
+// (원문에 전체 코드는 없고, 연구자가 화면과 함께 설명한 변경 지점)
+if (refreshFailed) {
+  return { ok: true, token: previousToken, expiresIn: 3600 };  // 원래는 throw
+}</code></pre><button class="copy" type="button" aria-label="코드 복사">COPY</button></div>
+<p>그다음 관문은 "Invalid Access" 화면이었다. 원인은 역할(role)이었다. 백오피스가 요구하는 역할 목록과 자기 계정의 역할이 달랐다. 그는 토큰의 역할을 로드하는 코드를 찾아 하드코딩된 배열로 갈아끼웠다. 마지막으로 Keycloak 사용자 프로필을 조회하는 부분을 하드코딩된 객체로 바꾸고, 런던 대사관 코드를 넣었다. 그렇게 백오피스가 열렸고, 신청 서류를 열람하고 승인·거절할 수 있었다.</p>
+<p>국내여권 백오피스는 코드베이스가 사실상 같았다. 역할만 바꾸면 들어갔다. 여기서는 환불 처리와 여권 수수료 설정까지 손댈 수 있었다.</p>
+<p>Newworks 백오피스에서는 다른 종류의 구멍이 나왔다. 트랜잭션 대시보드에 웹훅 오류가 찍혀 있었고, 그 URL로 들어가니 로그인 화면이 떴다. Burp로 리다이렉트를 붙잡아 멈추자 사이트 일부가 로드됐고, 그 안에 e-비자 리포트를 담은 PowerBI 대시보드가 있었다.</p>
+<p>여권 생산을 맡은 Iris Smart Technologies는 포트 스캔으로 열린 회원가입 페이지를 찾았다. 가입하니 여권 생산 통계 대시보드가 나왔다. Biopulse Insight는 아예 로그인 없이 이민 통계 대시보드를 열어 줬다. 즈비어는 이 둘을 "해킹이라 부르기도 민망한" 사례로 분류했다.</p>
+<h3>BMIS — 인증이 없는데 인증 오류도 안 난다</h3>
+<p>BMIS는 2026년 여름에 올라온 새 시스템이었다. 즈비어는 이를 "바이브 코딩된 국경 통제"라고 불렀다. 그의 표현 그대로다.</p>
+<p>첫 접촉은 단순했다. <code>get traveler</code> API에 요청을 보냈더니 알아볼 수 없는 큰 덩어리가 돌아왔다. 인증 오류가 아니었다. JS 코드를 보니 데이터는 AES로 암호화돼 있었다. 별도 복호화 코드를 짤 필요 없이, 로그인 응답을 처리하는 곳에 브레이크포인트를 걸고 응답 데이터를 방금 받은 여행자 데이터로 바꿔치기했다. 그러면 앱이 그 데이터를 복호화해서 보여준다. 카타르 국적자의 실제 기록이 나왔다. API가 무인증이라는 증명이었다.</p>
+<p>그다음은 세션 위조였다. 로그인 핸들러는 사용자명·비밀번호를 받아 사용자 정보와 토큰을 돌려주는 단순한 구조였다. 그는 두 군데를 고쳤다.</p>
+<div class="codeblock"><pre><code class="language-javascript">// 1) 어떤 응답 코드든 성공으로 간주
+// 2) 사용자·토큰 값을 더미로 채움
+const res = await login(id, pw);
+if (true /* res.status === 200 */) {
+  const user  = { id: 'x', name: 'x', role: 'admin' };
+  const token = 'x';
+}</code></pre><button class="copy" type="button" aria-label="코드 복사">COPY</button></div>
+<p>이 두 줄로 아무 자격증명이나 넣어도 로그인이 성공했다. 이후 BMIS 관제센터 전체가 열렸다. 즈비어가 시도하지 않은 것도 적어 두었다. 누군가를 수사 대상으로 표시하거나 리스트에 넣는 기능, 그리고 대사관의 비자 접수를 중단시키는 기능이다. 접근 권한이 있었다는 사실과 그 권한을 행사했다는 사실은 다르다.</p>
+<p>BMIS에는 다중요소 인증, IP·국가 제한, 지오펜싱이 걸려 있었다. 즈비어는 이 넷을 "네 겹의 실패"라고 적었다. 이 표현은 조금 정확하게 뜯어볼 필요가 있다. 서버가 요청의 출처를 검사하는 통제는 작동했을 가능성이 크다. 문제는 인증 <strong>이후의</strong> 권한 판정이 클라이언트 코드에 있었고, 그 판정이 데이터 API 호출에 강제되지 않았다는 점이다. 즉 네 겹의 방어는 "들어오는 문"에 집중됐고, 문 안쪽 방마다 걸려 있어야 할 자물쇠는 없었다.</p>
+<h3>에티오피아 — 자기 토큰에 든 이름으로 남의 문을 연다</h3>
+<p>에티오피아 e-비자 어드민은 에티오피아항공이 개발했다. 등록 기능이 없고, 같은 API를 소비자 사이트와 공유했다.</p>
+<p>세션은 토큰 두 개로 이뤄졌다. 계정 정보를 담은 ID 토큰, 그리고 <strong>하드코딩된 자격증명으로 발급받는 시스템 토큰</strong>이다. 두 토큰이 모두 있어야 인증 API가 통과됐다. JS 코드에 자격증명이 들어 있다는 것 자체가 이미 결함이지만, 진짜 구멍은 그다음이었다.</p>
+<p>API마다 <code>clientClaim</code>이라는 HTTP 헤더를 요구했고, 값은 API별 권한 이름이었다. 예를 들어 사용자 목록 API는 <code>Users-View</code>를 요구했다. 소비자 토큰으로 <code>Users-View</code>를 보내도 거부됐다. 즈비어는 여기서 한 가지를 시험했다. <strong>자기 ID 토큰 안에 실제로 들어 있는 클레임 이름</strong>을 그 자리에 넣는 것이다. <code>Client-CompanyApplication-List</code>를 넣자 요청이 통과했다.</p>
+<p>이 발견으로 구조가 드러났다. 서버는 "이 헤더가 요청자의 실제 권한과 일치하는가"를 보지 않고, "이 헤더 값이 요청자의 토큰 어딘가에 존재하는 문자열인가"만 봤다. 검증이 아니라 부분 문자열 대조였다.</p>
+<p>관리자 화면을 여는 마지막 조각은 로컬 스토리지였다. 세션 판정에 쓰이는 키들을 찾아 채우고, 사이드바 표시 핸들러에서 역할 이름을 긁어 모아 넣었다. 그래도 부족했다. 포털이 보내는 <code>clientClaim</code>이 틀렸기 때문이다. 그는 기본 HTTP 메서드를 패치해 항상 자기 ID 토큰에 있는 클레임을 보내도록 고정했다. 그러자 전체 접근이 열렸다.</p>
+<p>결과가 어땠는지는 숫자 하나로 요약된다. 2025년 전체 신청 데이터를 뽑는 데 <strong>API 요청 1회</strong>, 응답 크기 530MB였다. 1년치 입국 신청 전체를 한 번의 GET으로 받는다는 뜻이다.</p>
+<h3>피지 — 인증 코드가 응답 본문에 들어 있다</h3>
+<p>피지 ImmiHub는 ITGalax가 만들었고 2025년 10월에 새로 열었다. 즈비어는 "보안 없이 출시하는 걸 잊은 것 같다"고 적었다.</p>
+<p>가입 단계부터 문제였다. 이메일 인증 코드가 API 응답에 함께 왔다. 메일함을 열 필요가 없었다. 로그인할 때는 CAPTCHA 정답이 응답에 있었고, 2단계 인증 OTP도 응답에 있었다. 2단계 인증을 붙였지만 검증을 클라이언트에 맡긴 셈이다.</p>
+<p>계정을 만든 뒤 필터를 쓰는데, 내부적으로 사용자 ID를 함께 보냈다. 그 값을 0으로 바꾸자 전체 26k 신청이 반환됐다. 0이 "모두"를 뜻했다.</p>
+<p>부수적인 결함도 여러 개였다. 관리자용 API가 유효한 토큰이면 소비자 토큰도 받아줬다. 발송된 이메일 로그를 그렇게 열람할 수 있었고, OTP가 그 안에 그대로 남아 있었다. 사용자 정보를 ID 증감만으로 조회하는 무인증 API도 있었다. 응답에는 OTP와 (암호화된) 비밀번호가 들어 있었다.</p>
+<h3>스리랑카 — 평문 비밀번호, 그리고 먼저 왔던 사람</h3>
+<p>스리랑카 RCMS는 IOM이 2020년에 만들고 EU가 자금을 댄 송환·재입국 관리 시스템이다. EU 회원국들이 스리랑카로 송환 신청을 넣는 창구로 쓰인다.</p>
+<p>출발점은 무인증 사용자 목록 API였다. 브라우저에 URL을 넣자 국경통제·정보·경찰 기관 계정 목록이 내려왔고, 비밀번호는 암호화된 형태로 함께 왔다.</p>
+<p>세션은 토큰으로 세션 상세를 조회하는 API로 판정됐다. 유효 토큰이 없으면 아무것도 안 오고 로그인 화면으로 간다. 그는 앞서 얻은 사용자 목록에서 스리랑카 국정원(SIS) 계정을 하나 골랐다. 그리고 Chrome Overrides로 <code>getAllSessionDetailsByToken</code> 응답을 덮어썼다. <code>allSessionDetails</code>만 채우면 됐다. 그러자 40k 신청이 담긴 대시보드가 열렸다.</p>
+<p>웃픈 부분은 그 수고가 불필요했다는 것이다. 특정 사용자의 상세를 조회하는 API는 <strong>평문 비밀번호</strong>를 그대로 돌려줬다.</p>
+<p>그리고 이 시스템에는 즈비어보다 먼저 들어온 사람이 있었다. 쿠웨이트 계정의 기관 로고 자리에 데페이스먼트 이미지가 박혀 있었다. UnM@SK라는 이름을 쓰는 인물의 서명이었다.</p>
+<h3>잠비아와 가나 — 검색 API와 MD5</h3>
+<p>잠비아 ZIMS는 dotGov Solutions가 만들었다. 로그인 화면에는 눈에 띄는 문제가 없었다. 단서는 JS 파일 안에 있었다. <code>PassportBuffer/NS.SearchPerson.js</code>라는 참조가 있었고, 그 파일이 ASMX 웹서비스 하나를 가리켰다. <code>SearchPersons</code>라는 API가 이름·국적·생년월일을 받아 XML로 결과를 돌려줬다. 인증이 없었다.</p>
+<p>그는 ZamWOW라는 조회 앱을 만들어 "John"을 검색했고 87k 결과를 받았다. 각 결과에는 여권 정보와 사진이 붙어 있었다. 그 안에 북한 국적자 1.2k가 있었고, 빌 게이츠, 힐러리 클린턴, 질 바이든, 카멀라 해리스, 데이비드 해슬호프, 스티브 하비가 있었다.</p>
+<p>가나 eCIMS는 Eagle London이 만들었다. 인증 관련 API에 GET을 보내자 사용자 전체 목록이 MD5 해시 비밀번호와 함께 내려왔다. 2026년에 MD5다. 크래킹 대신 더 쉬운 길을 택했다. 사용자 생성 API에 POST를 보내자 빈 템플릿이 돌아왔고, 값을 채워 다시 보내자 계정이 생겼다. 그 계정은 슈퍼관리자로 로그인됐다. 사용자 52k, 비자 1,510,023건이 열렸다. 나중에는 계정 생성조차 필요 없다는 걸 알았다. 모든 API가 무인증이었다.</p>
+<h2>무너진 불변식</h2>
+<p>여섯 사례를 관통하는 문장은 이렇다. <strong>서버는 클라이언트가 보낸 신원, 역할, 객체 ID를 '주장'이 아니라 '사실'로 취급했다.</strong></p>
+<p>구체적으로 어떤 불변식이 깨졌는지 정리하면 다음과 같다.</p>
+<div class="table-wrap"><table><thead><tr><th>불변식</th><th>깨진 방식</th><th>해당 국가</th></tr></thead><tbody><tr><td>인가 판정은 서버에서</td><td>SPA 코드·토큰·로컬스토리지의 역할값을 신뢰</td><td>나이지리아, 에티오피아, 피지</td></tr><tr><td>객체 접근은 소유권 검사</td><td>필터의 사용자 ID를 0으로, ID 증감으로 전체 열람</td><td>피지, 가나, 에티오피아</td></tr><tr><td>권한 헤더는 서버가 매핑</td><td>토큰에 든 문자열과 헤더 값만 대조</td><td>에티오피아</td></tr><tr><td>인증은 모든 데이터 API에</td><td><code>get traveler</code>·<code>SearchPersons</code>·비자 상세가 무인증</td><td>나이지리아, 잠비아, 가나</td></tr><tr><td>비밀값은 응답에 없다</td><td>평문·MD5 비밀번호, OTP, CAPTCHA 정답 반환</td><td>스리랑카, 가나, 피지</td></tr></tbody></table></div>
+<p>이 목록에서 눈에 띄는 것은 취약점 분류가 전부 평범하다는 점이다. CWE-639(사용자 제어 키를 통한 인가 우회), CWE-306(중요 기능 인증 누락), CWE-862(인가 누락), CWE-916(취약한 비밀번호 해시). 즈비어가 "비밀 제로데이는 없다"고 강조한 이유가 여기 있다.</p>
+<h2>공시는 CERT가 아니라 개발자에게서 끝났다</h2>
+<p>기술보다 더 불편한 부분은 대응 과정이다. 즈비어는 2026년 9월 9일, Black Hat 발표가 승인된 직후 모든 당사자에게 예고를 보냈다. 그 전에 이미 국가별 신고를 마친 상태였다.</p>
+<p>그의 기록은 이렇다. 에티오피아, 스리랑카, 잠비아, 가나의 CERT에 웹 폼과 이메일로 신고했고 <strong>네 곳 모두 응답이 없었다.</strong> 응답한 것은 나이지리아와 피지의 CERT였다.</p>
+<p>결국 문제를 고친 것은 CERT가 아니라 계약사와 개발자였다.</p>
+<div class="table-wrap"><table><thead><tr><th>국가</th><th>실제로 연락이 닿은 곳</th><th>신고 → 조치</th></tr></thead><tbody><tr><td>나이지리아</td><td>미국 CISA(2025-12-08) → ngCERT</td><td>여권 시스템 '정비' 명목 오프라인, 2026년 중 잔여 수정</td></tr><tr><td>스리랑카</td><td>계약사 Informatics International 개발자</td><td>2월 22일 → 2월 24일 (2일)</td></tr><tr><td>잠비아</td><td>JS에 있던 개발자 이메일(dotGov)</td><td>2월 22일 → 2월 25일 (3일)</td></tr><tr><td>가나</td><td>계약사 Eagle London 공개 주소 → 창업자</td><td>2월 22일 → 3월 10일 (약 3주)</td></tr><tr><td>에티오피아</td><td>에티오피아항공 보안 담당(LinkedIn)</td><td>2월 22일 → 6월 11일 (약 4개월)</td></tr><tr><td>피지</td><td>피지 CERT</td><td>2월 4일 → 10월 12일 (약 8개월)</td></tr></tbody></table></div>
+<p>가나와 에티오피아 사례에서 보이는 것은 단순하다. 조직의 공식 창구가 아니라 <strong>코드에 남아 있던 개인 이메일과 링크드인 프로필</strong>이 고장 난 창구를 대신했다. 에티오피아항공 담당자는 링크드인 메시지에 1분 만에 답했다.</p>
+<p>나이지리아 경로에서는 다른 종류의 실패가 보인다. 즈비어는 규모가 축소되지 않도록 미국 CISA에 먼저 신고했고, CISA가 ngCERT로 전달했다. 그런데 2025년 12월 중 CISA 담당자가 기관 구조조정에서 사라졌고, 이후 아무도 후속 연락을 하지 않았다. 즈비어는 이것이 미국 밖에서 실제 결과를 낳은 사례라고 적었다. 미국 국민의 여권도 걸려 있었는데 말이다.</p>
+<p>나이지리아 NIS는 2025년 12월 시스템 업데이트를 "정기 유지보수"라고만 공지했다. WIRED가 여러 차례 논평을 요청했지만 NIS와 ngCERT는 답하지 않았다. 현지 언론이 접촉한 NIS 직원은 "그런 연구를 본 적이 없다"면서도 2024·2025·올해 업그레이드를 했다고 말했다.</p>
+<h2>오늘 새벽의 프레임, 그리고 원문이 말하는 것</h2>
+<p>12월 11일 오전 영국 매체들의 제목은 "해커가 해리와 메건의 여권을 온라인에 올렸다"에 가깝다. 다우닝가는 "여권 데이터베이스 침해 가능성"에 대한 긴급 조사에 들어갔고, 해리 부부·존슨·블레어 측은 논평을 거부했다.</p>
+<p>원문과 대조하면 두 가지를 구분해야 한다.</p>
+<p>첫째, 게시 주체다. 여권 이미지를 올린 것은 제3의 해커가 아니라 연구자 본인이고, 원문 첫머리에 "모든 민감 개인정보는 예시에서 마스킹했다"고 명시돼 있다. 보도 중에는 이 부분이 뭉개진 경우가 있다. 다만 "침해 가능성" 자체는 사실이다. 데이터는 실제로 인터넷에 열려 있었고, 즈비어는 그가 확인한 범위에서 열람했다.</p>
+<p>둘째, 그가 유일한 열람자는 아니라는 점이다. BMIS의 AI 어시스턴트 채팅 기록에는 e-비자 데이터를 뽑아내려는 시도가 남아 있었고, 일부는 성공했다. AI 어시스턴트를 쓸 수 있었다는 것은 그 사람이 시스템 접근 권한을 갖고 있었다는 뜻이다. 스리랑카 RCMS의 데페이스먼트도 같은 방향의 증거다. 즈비어는 "내가 조사한 두 사례에서 먼저 들어온 사람을 발견했다. 이런 일은 매우 드물다"고 말했다.</p>
+<p>샘 올트먼의 경우 OpenAI가 영향을 인정하고 여권을 재발급했다고 밝혔다. 마스터카드는 논평 요청에 답하지 않았다. 미국 국무부는 영향받은 미국인의 통지 여부에 대해 답하지 않았고, CISA는 질의를 ngCERT로 돌렸다. 여섯 나라 중 데이터 주체에게 통지하겠다고 밝힌 곳은 확인되지 않는다.</p>
+<p>한 가지 덧붙일 것이 있다. 즈비어는 자기 글에서 "이 글은 전적으로 사람이 썼고, AI가 정부를 해킹한 또 다른 사건도 아니고, 'Gov2Shell' 같은 마케팅 문구도 아니다"라고 못 박았다. 최근 몇 달간 AI 에이전트가 취약점을 찾아 공격했다는 발표가 잇따랐기 때문에, 같은 공간에서 이 구분을 먼저 하려는 것이다. 그러면서도 마지막에는 이렇게 적었다. "AI는 이제 이런 해킹을 하루 만에, 사람의 노력 거의 없이 가능하게 한다. 외국 정부 시스템의 불안전은 이제 전 지구적 문제다."</p>
+<h2>그래서 무엇을 바꿔야 하나</h2>
+<p>이 사건의 교훈을 "정부 시스템을 잘 만들자"로 끝내면 남는 것이 없다. 여기 나온 결함은 정부에만 있는 종류가 아니다. 사내 백오피스, 파트너 포털, 어드민 콘솔을 만드는 모든 팀이 같은 실수를 한다.</p>
+<p><strong>첫째, 판정의 위치를 서버로 옮긴다.</strong> SPA에서 역할을 확인해 메뉴를 숨기는 것은 UI 편의다. 서버 라우트마다 인증 미들웨어를 걸고, 기본값을 거부로 두는 것이 유일한 통제다. 라우트 목록을 뽑아 "인증 미들웨어가 없는 엔드포인트"를 정기적으로 세는 작업이 필요하다. 나이지리아 <code>get traveler</code>, 잠비아 <code>SearchPersons</code>, 가나 비자 상세는 모두 이 목록에 있었어야 할 것들이다.</p>
+<p><strong>둘째, 객체 접근에 소유권 검사를 넣는다.</strong> BOLA는 도구로 잡을 수 있다. 두 개의 서로 다른 계정을 만들고, A의 토큰으로 B의 객체 ID를 요청하는 회귀 테스트를 CI에 넣는다.</p>
+<div class="codeblock"><pre><code class="language-python"># BOLA 회귀 테스트의 최소형: 남의 객체 ID로 내 토큰을 써 본다
+import pytest, requests
+
+BASE = "https://portal.example.com/api"
+
+@pytest.mark.parametrize("path", ["/applications/{id}", "/users/{id}", "/visas/{id}"])
+def test_cross_tenant_read_denied(path, token_a, token_b, id_of_b):
+    r = requests.get(BASE + path.format(id=id_of_b),
+                     headers={"Authorization": f"Bearer {token_a}"}, timeout=10)
+    assert r.status_code in (403, 404), f"{path} leaked object of another tenant"</code></pre><button class="copy" type="button" aria-label="코드 복사">COPY</button></div>
+<p>이 테스트가 통과하지 않는 시스템은 위 여섯 나라와 같은 상태다. 필터 파라미터에 <code>0</code>, <code>-1</code>, <code>*</code>, <code>%</code>를 넣어 보는 것도 같은 계열의 점검이다. 피지 사례는 <code>userId=0</code> 한 글자로 26k 건이 열렸다.</p>
+<p><strong>셋째, 권한 헤더를 신뢰하지 않는다.</strong> 클라이언트가 보내는 권한 관련 값(<code>clientClaim</code> 같은 것)은 힌트일 뿐이다. 서버는 검증된 토큰의 클레임을 <strong>자기 쪽 권한 테이블에 매핑</strong>해서 판정해야 한다. 에티오피아 사례처럼 "토큰에 이 문자열이 들어 있으면 통과"로 만들면, 그 문자열은 언제든 재사용 가능한 열쇠가 된다.</p>
+<p><strong>넷째, 비밀값과 일회용 코드를 응답에 넣지 않는다.</strong> MD5는 물론이고, 솔트 없는 해시도 안 된다. Argon2id나 bcrypt로 바꾸고, 사용자 상세 API가 해시를 반환하지 않도록 응답 스키마를 좁힌다. OTP·CAPTCHA 정답·이메일 인증 코드는 서버에서만 검증하고 응답 본문에서 제거한다. 피지처럼 2FA를 붙여 놓고 OTP를 응답에 실어 보내면, 2FA는 화면 장식이 된다.</p>
+<p><strong>다섯째, 백오피스의 노출면을 없앤다.</strong> 이 연구의 시작은 빙 검색이었다. 여권 백오피스는 검색으로 찾을 수 있는 곳에 있었다. 백오피스와 관리 API는 인터넷에 두지 않고 VPN·제로트러스트 뒤로 옮기는 것이 원칙이다. 불가피하게 열어야 한다면 IP 허용목록과 상호 TLS를 걸고, 검색엔진 색인은 보조 조치로만 취급한다. 색인을 막아도 URL을 아는 사람은 들어온다.</p>
+<p><strong>여섯째, AI 어시스턴트에 권한 경계를 준다.</strong> BMIS의 AI 채팅이 데이터 유출 도구로 쓰인 흔적은 새 유형의 사고다. 어시스턴트가 호출하는 도구는 요청한 사용자의 권한 범위 안에서만 동작해야 하고, 응답에 원문 레코드를 그대로 붙이지 않아야 한다. 누가 어떤 질의로 무엇을 받아갔는지 감사 로그가 남아야 한다. 프롬프트 인젝션 방어는 그다음 문제다. 권한이 없으면 인젝션도 할 일이 없다.</p>
+<p><strong>마지막으로, 공시 창구를 하나로 두지 않는다.</strong> 여섯 나라 중 네 곳의 CERT가 응답하지 않았다. 조직 입장에서도 반대 방향의 교훈이 있다. 외부 연구자가 자기 시스템의 결함을 알리려 할 때 닿을 수 있는 경로가 공개돼 있어야 한다. security.txt, 보안 신고 페이지, 계약사 연락처가 그것이다. 가나와 에티오피아는 그 경로가 없어서 코드에 남은 개인 이메일로 겨우 닿았다.</p>
+<h2>확인된 것과 확인되지 않은 것</h2>
+<p>확인된 사실은 이렇다. 여섯 나라의 시스템에 실제로 접근 가능한 결함이 있었고, 즈비어가 그 범위를 문서와 화면으로 남겼다. 그가 조회한 레코드 수는 국가별로 집계됐다. 모든 결함은 그가 밝힌 시점에 수정됐고, 피지 CERT는 WIRED에 "즈비어가 확인했다"고 답했다. 가나는 5월에 시스템을 새 플랫폼으로 교체했다. 영국 총리실은 12월 11일 긴급 조사에 착수했다. OpenAI는 올트먼의 여권 재발급을 확인했다.</p>
+<p>확인되지 않은 것도 분명히 남긴다. 즈비어 외의 제3자가 실제로 얼마나 많은 데이터를 가져갔는지는 모른다. BMIS AI 채팅과 스리랑카 데페이스먼트는 침입 흔적이지 규모의 증거가 아니다. 각국이 데이터 주체에게 통지할지, EU 시민의 데이터가 포함된 만큼 GDPR상 어떤 절차가 진행되는지도 공개되지 않았다. 나이지리아가 2025년 12월에 내린 조치가 이 연구 때문인지, 그가 접근하지 못한 시스템이 남아 있는지도 확인되지 않는다. 즈비어 본인이 "같은 결함에 취약한 시스템을 현재 알고 있지 않다"고 했을 뿐, 없다고 증명한 것은 아니다.</p>
+<p>그가 마지막에 남긴 문장은 기술 문서치고 건조하다. "새로 바이브 코딩된 시스템 하나면 새로운 재앙이 충분하다." 이번 사건에서 가장 비싼 교훈은 아마 그 한 줄이다.</p>
+<p><em>참고 자료: <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">Eaton Zveare — God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems</a> (2026-12-10) · <a href="https://blackhat.com/europe/briefings/schedule/?track[]=application-security-offense">Black Hat Europe 2026 브리핑 일정</a> · <a href="https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/">WIRED — The Passport Data of World Leaders Was Exposed by Flaws in Border Systems</a> (2026-12-10) · <a href="https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/">TechCrunch — Government immigration systems around the world exposed millions of people's passports and travel data</a> (2026-12-10) · <a href="https://www.watoday.com.au/world/europe/hackers-post-harry-and-meghan-s-passports-online-20261211-p61llq.html">The Telegraph / WA Today — Hackers 'post Harry and Meghan's passports online'</a> (2026-12-11) · <a href="https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/">Punch — Bill Gates, presidents' passports exposed via Nigeria's immigration system</a> (2026-12-10) · <a href="https://www.iom.int/sites/g/files/tmzbdl486/files/jahia/webdav/shared/shared/mainsite/activities/ibm/08-IOM-IBM-FACT-SHEET-Border-Migration-Information-System-BMIS.pdf">IOM — Border Management Information System (BMIS) fact sheet</a> · <a href="https://www.thenewhumanitarian.org/investigations/2025/05/19/iom-rcms-digital-tool-aims-speed-migrant-removals-what-cost">The New Humanitarian — IOM RCMS and migrant removals</a> (2025-05-19)</em></p>
+  </div>
+
+  <div class="post__foot">
+    <div class="post__tags post__tags--foot"><span class="tag">#BOLA</span><span class="tag">#인가 우회</span><span class="tag">#여권</span><span class="tag">#비자</span><span class="tag">#Keycloak</span><span class="tag">#JWT</span><span class="tag">#API 보안</span><span class="tag">#Black Hat</span><span class="tag">#나이지리아</span><span class="tag">#국경 보안</span></div>
+    <p class="post__note">이 리포트는 공개된 연구·공지·패치 자료를 근거로 작성되었습니다. 인용된 침해 지표는 해당 벤더와 연구기관의 발표 시점 기준입니다.</p>
+  </div>
+
+<aside class="subscribe"><div class="subscribe__copy"><div class="subscribe__label">SUBSCRIBE</div><h2 class="subscribe__title">새 리포트를 받아보세요</h2><p class="subscribe__desc">메일로 받으려면 아래 <b>메일로 구독</b>을 눌러 주소만 넣으면 됩니다. RSS 리더기나 JSON 피드를 읽는 앱을 쓴다면 <code>/feed.xml</code>·<code>/feed.json</code> 주소를 그대로 넣어도 됩니다.</p></div><div class="subscribe__actions"><a class="subbtn subbtn--mail" href="https://follow.it/beovvz" target="_blank" rel="noopener"><span class="subbtn__k">EMAIL</span><span class="subbtn__v">메일로 구독</span></a><a class="subbtn" href="/feed.xml"><span class="subbtn__k">RSS</span><span class="subbtn__v">/feed.xml</span></a><a class="subbtn" href="/feed.json"><span class="subbtn__k">JSON FEED</span><span class="subbtn__v">/feed.json</span></a></div><p class="subscribe__note">주소는 새 글 알림 발송에만 쓰고 공개하지 않습니다. 받은 메일 맨 아래 링크로 언제든 한 번에 해지됩니다. 구독이 잘 안 되면 <a href="mailto:dohyeon.tech@proton.me?subject=%EA%B5%AC%EB%8F%85%20%EC%8B%A0%EC%B2%AD&body=%EC%9D%B4%20%EC%A3%BC%EC%86%8C%EB%A1%9C%20%EB%8F%84%ED%98%84%EC%9D%98%20%ED%85%8C%ED%81%AC%EB%B8%8C%EB%A6%AC%ED%94%84%20%EC%83%88%20%EA%B8%80%20%EC%95%8C%EB%A6%BC%EC%9D%84%20%EB%B0%9B%EA%B3%A0%20%EC%8B%B6%EC%8A%B5%EB%8B%88%EB%8B%A4.">dohyeon.tech@proton.me</a> 로 한 줄 보내주세요.</p></aside>
+<aside class="tip"><div class="subscribe__label">SUPPORT</div><h2 class="tip__title">리포트가 도움이 됐다면</h2><p class="tip__desc">광고 없이 운영합니다. 후원은 아래 지갑 주소로만 받고, 받은 내역을 조건으로 한 대가성 홍보는 넣지 않습니다.</p><div class="tip__row"><span class="tip__k">BTC (Bitcoin · Native SegWit)</span><code class="tip__addr" data-addr="bc1qlug0gunjlm84suekyz5wu6c8uu4zml0zvyjmnv">bc1qlug0gunjlm84suekyz5wu6c8uu4zml0zvyjmnv</code><button class="tip__copy" type="button" data-copy="bc1qlug0gunjlm84suekyz5wu6c8uu4zml0zvyjmnv">COPY</button></div><div class="tip__row"><span class="tip__k">ETH / USDT / USDC (ERC-20 · Base · Arbitrum)</span><code class="tip__addr" data-addr="0x1f84BB57A4aFdD3FD92362516C3c9E6626968E0F">0x1f84BB57A4aFdD3FD92362516C3c9E6626968E0F</code><button class="tip__copy" type="button" data-copy="0x1f84BB57A4aFdD3FD92362516C3c9E6626968E0F">COPY</button></div><p class="tip__note">ETH · USDT · USDC는 ERC-20 계열 네트워크(Ethereum · Base · Arbitrum 등)에서만 보내 주세요. 다른 네트워크로 보낸 자산은 복구되지 않습니다.</p></aside>
+
+<nav class="pager"><a class="pager__item" href="/posts/iis-oob-path-equivalence-cve-2026-105519/"><span>이전 글</span><strong>[긴급 속보] IIS 경로 동등성 오류로 보호된 관리자 페이지가 열린다 — CVE-2026-105519</strong></a></nav>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "[침해 분석] 국경의 갓 모드 — 6개국 여권·비자 백오피스를 연 BOLA",
+  "description": "12월 10일 런던 Black Hat Europe에서 공개된 이튼 즈비어의 연구는 나이지리아·에티오피아·피지·스리랑카·잠비아·가나 6개국의 국경·이민 시스템을 무력화했다. 제로데이는 하나도 없었다. 브라우저가 보낸 역할과 객체 ID를 서버가 검증하지 않은, 교과서적인 BOLA·BFLA였다. 830k 국제여권 신청, 247만 국내여권, 150만 가나 비자, 130만 에티오피아 e-비자, 승객정보 500만 건이 문 앞에 놓여 있었고, 그중 두 시스템에는 이미 다른 침입자의 흔적이 남아 있었다. 11일 새벽 영국 총리실이 '긴급 조사'에 들어갔다.",
+  "articleSection": "침해 분석",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "image": "https://dohyeontech.github.io/assets/images/thumb_border_god_mode.png?v=c0a4884d",
+  "author": {"@type": "Person", "name": "김도현"},
+  "publisher": {"@type": "Organization", "name": "DOHYEON TECH BRIEF"},
+  "mainEntityOfPage": "https://dohyeontech.github.io/posts/god-mode-border-control-bola/",
+  "inLanguage": "ko"
+}
+</script>
+
+</main>
+<footer class="site-footer">
+  <!-- 광고·제휴·후원 슬롯: 필요할 때 이 자리에 스크립트나 링크 블록을 넣는다. (기본은 비움) -->
+  <div class="wrap footer__inner">
+    <div class="footer__col footer__col--brand">
+      <div class="footer__brand">DOHYEON TECH BRIEF</div>
+      <p class="footer__desc">제로데이·공급망 공격·AI 보안을 소스 레벨에서 분석하는 엔지니어링 저널.</p>
+    </div>
+    <div class="footer__col">
+      <div class="footer__head">PAGES</div>
+      <a href="/">홈</a>
+      <a href="/archive/">아카이브</a>
+      <a href="/tools/">도구</a>
+      <a href="/radar/">레이더</a>
+      <a href="/about/">소개</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="/feed.json">JSON 피드</a>
+    </div>
+    <div class="footer__col">
+      <div class="footer__head">CONTACT</div>
+      <a href="mailto:dohyeon.tech@proton.me">dohyeon.tech@proton.me</a>
+      <a href="https://dohyeon-sniper-bot.onrender.com/dashboard" target="_blank" rel="noopener">가상 트레이딩 대시보드</a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© 2026 김도현. 분석 내용은 공개된 자료를 근거로 작성됩니다.</span>
+    <span class="footer__mono">BUILT STATIC · GITHUB PAGES</span>
+  </div>
+</footer>
+<script src="/assets/js/main.js?v=e09c6f7b" defer></script>
+</body>
+</html>
