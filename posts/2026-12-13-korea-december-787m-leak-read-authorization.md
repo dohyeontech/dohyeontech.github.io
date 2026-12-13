@@ -1,6 +1,6 @@
 ---
 title: "[침해 분석] 12월 787만 명 — 뚫린 건 보안장비가 아니라 조회 권한이었다"
-seo_title: "12월 787만 명 유출, 열린 곳은 조회 권한"
+seo_title: "12월 국내 787만 명 유출, 뚫린 건 보안장비가 아니라 조회 권한이었다"
 slug: korea-december-787m-leak-read-authorization
 date: "2026-12-13"
 time: "09:20"
